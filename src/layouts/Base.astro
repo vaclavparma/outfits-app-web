@@ -4,6 +4,7 @@ import '@fontsource/ibm-plex-mono/500.css';
 import '../styles/global.css';
 import { SITE, href, type Lang } from '../site';
 import { t } from '../i18n';
+import { homeJsonLd } from '../jsonld';
 
 interface Props {
   lang: Lang;
@@ -55,6 +56,7 @@ const ogLocale = { en: 'en_US', cs: 'cs_CZ' } as const;
     <meta property="og:image:height" content="630" />
     <meta property="og:image:alt" content={s.meta.ogImageAlt} />
     <meta name="twitter:card" content="summary_large_image" />
+    {path === '' && !noindex && <script type="application/ld+json" set:html={homeJsonLd(lang)} />}
   </head>
   <body>
     <a class="skip visually-hidden" href="#main">{lang === 'en' ? 'Skip to content' : 'Přeskočit na obsah'}</a>
