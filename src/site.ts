@@ -6,6 +6,7 @@ export const SITE = {
   appStore: "https://apps.apple.com/app/id6802752111",
   googlePlay: "https://play.google.com/store/apps/details?id=eu.oscillator.outfits",
   github: "https://github.com/vaclavparma/outfits-app",
+  instagram: "https://www.instagram.com/theoutfitsapp_/",
   coffee: "https://buymeacoffee.com/vaclavparma",
   illustrator: { handle: "lucylens.cz", url: "https://lucylens.cz" },
   author: { name: "Václav Parma", url: "https://vaclavparma.cz" },

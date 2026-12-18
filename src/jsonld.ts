@@ -41,7 +41,7 @@ export function homeJsonLd(lang: Lang) {
         image: abs('/icon.png'),
         screenshot: (['outfit', 'wardrobe', 'diary', 'stats'] as const).map((shot) => abs(screenshot(lang, shot))),
         downloadUrl: [SITE.appStore, SITE.googlePlay],
-        sameAs: [SITE.appStore, SITE.googlePlay, SITE.github],
+        sameAs: [SITE.appStore, SITE.googlePlay, SITE.instagram, SITE.github],
         author: { '@id': person },
         publisher: { '@id': person },
       },

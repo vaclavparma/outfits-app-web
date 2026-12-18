@@ -38,6 +38,7 @@ ${en.support.faq.map(([q, a]) => `- **${q}** ${a}`).join('\n')}
 
 ## Optional
 
+- [Instagram](${SITE.instagram})
 - [Source code on GitHub](${SITE.github})
 - Contact: ${SITE.email}
 `;
