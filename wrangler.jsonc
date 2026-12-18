@@ -1,0 +1,15 @@
+// Cloudflare Workers deploy (`npx wrangler deploy`): a static-assets-only
+// Worker serving the Astro build in dist/. No server code, no adapter.
+// Without this file Wrangler tries to set the project up for SSR itself
+// ("astro add cloudflare"), and that breaks the build.
+{
+  "name": "outfits-app-web",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./dist",
+    // /privacy → /privacy/, as the sitemap and canonical URLs expect
+    "html_handling": "auto-trailing-slash",
+    // unknown URLs get the nearest 404.html up the path, so /cs/… gets cs/404.html
+    "not_found_handling": "404-page"
+  }
+}

@@ -14,7 +14,7 @@ export const SITE = {
 };
 
 export type Lang = "en" | "cs";
-// Pages end with a slash (/privacy/), as Cloudflare Pages serves them and the sitemap lists them.
+// Pages end with a slash (/privacy/), as Cloudflare serves them and the sitemap lists them.
 export const href = (lang: Lang, path = "") => {
   const p = path.replace(/^\/|\/$/g, "");
   return (lang === "en" ? "/" : "/cs/") + (p ? `${p}/` : "");
